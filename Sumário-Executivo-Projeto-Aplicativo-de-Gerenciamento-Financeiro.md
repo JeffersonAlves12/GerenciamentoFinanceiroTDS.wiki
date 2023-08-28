@@ -10,3 +10,6 @@ O objetivo central do aplicativo é capacitar os usuários a exercer um controle
 - **Lembretes de Pagamento:** Receba alertas para evitar atrasos em contas e pagamentos.
 - **Acompanhamento de Investimentos:** Monitoramento de portfólio e desempenho de investimentos.
 - **Acesso Móvel:** Gerencie finanças em qualquer lugar, através de dispositivos móveis.
+
+## Conclusão
+Em resumo, o Aplicativo de Gerenciamento Financeiro oferece uma solução completa para aprimorar o controle das finanças pessoais. Com recursos detalhados, gráficos claros, alertas de pagamento e monitoramento de investimentos, ele se torna essencial para decisões financeiras informadas e eficazes, potencialmente transformando a maneira como os usuários gerenciam suas finanças.
