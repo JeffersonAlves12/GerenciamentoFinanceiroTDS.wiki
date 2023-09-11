@@ -28,13 +28,13 @@ Este é um documento que enumera todos os requisitos do sistema. Para que o proj
 ***
 
 
-**Nome do Caso de Uso: **Visualizar Gráfico Financeiro
+**Nome do Caso de Uso:** Visualizar Gráfico Financeiro
 
 **Ator Principal:** Usuário
 
 **Breve Descrição:** O usuário visualiza gráficos relacionados às suas finanças.
 
-Fluxo Principal:
+**Fluxo Principal:**
 
 - O usuário seleciona a opção 'Gráficos Financeiros'.
 - O usuário escolhe o tipo de gráfico que deseja visualizar (por exemplo, gastos por categoria).
